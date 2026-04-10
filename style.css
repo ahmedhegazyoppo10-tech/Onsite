@@ -1,0 +1,78 @@
+ :root {
+            --primary-color: #0d6dfd; 
+            --dark-bg: #111111;
+            --dark-card: #1a1a1a;
+            --text-main: #eeeeee;
+            --text-muted: #aaaaaa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-main);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        
+        .navbar { background: transparent; transition: 0.5s; padding: 20px 0; }
+        .navbar.scrolled { background: var(--dark-bg); box-shadow: 0 4px 20px rgba(0,0,0,0.5); padding: 10px 0; }
+        .navbar-brand { font-family: 'Saira Extra Condensed', sans-serif; font-size: 2rem; letter-spacing: 1px; color: var(--primary-color) !important; }
+        .nav-link { color: var(--text-main) !important; font-weight: 500; margin-left: 15px; }
+        .nav-link:hover { color: var(--primary-color) !important; }
+
+        
+        .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 100px; }
+        
+        
+        .profile-img-container {
+            width: 250px; height: 250px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid var(--primary-color);
+            box-shadow: 0 0 30px rgba(13, 110, 253, 0.5);
+            margin: 0 auto 30px;
+        }
+        .profile-img-container img {
+            width: 100%; height: 100%; object-fit: cover;
+        }
+
+        .typed-text { color: var(--primary-color); font-weight: bold; border-right: 3px solid var(--primary-color); animation: blink 0.7s infinite; }
+        @keyframes blink { 50% { border-color: transparent; } }
+
+        
+        .skill-card {
+            background-color: var(--dark-card);
+            border: 1px solid transparent;
+            border-radius: 15px;
+            transition: 0.4s ease;
+            cursor: pointer;
+            padding: 30px;
+        }
+        .skill-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .skill-icon { font-size: 3rem; color: var(--primary-color); margin-bottom: 20px; }
+
+        .project-card {
+            background-color: var(--dark-card);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid transparent;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+        
+        .project-img { height: 200px; background-color: #333; display: flex; align-items: center; justify-content: center; color: #555; }
+        .project-img img { width: 100%; height: 100%; object-fit: cover; }
+        
+        .project-body { padding: 20px; }
+        .tech-badge { background: rgba(13, 110, 253, 0.1); color: var(--primary-color); border: 1px solid var(--primary-color); font-size: 0.8rem; }
+
+        section { padding: 80px 0; }
+        .section-title { font-family: 'Saira Extra Condensed', sans-serif; font-size: 3rem; margin-bottom: 50px; }
